@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1742618834 source:c:\users\dell\documents\progsc\programmesc\llc\log_llc_biblio.c
+	"LOG_LLC_BIBLIO.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<string.h>
+	<conio.h>
+	<windows.h>
+	<unistd.h>
+
+1742611335 c:\users\dell\documents\progsc\programmesc\llc\log_llc_biblio.h
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<string.h>
+	<unistd.h>
+	<windows.h>
+
+1742603768 source:c:\users\dell\documents\progsc\programmesc\llc\main.c
+	"LOG_LLC_BIBLIO.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<string.h>
+	<conio.h>
+	<windows.h>
+
